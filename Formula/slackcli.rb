@@ -4,21 +4,21 @@
 class Slackcli < Formula
   desc "Slack CLI - Interact with Slack from command line"
   homepage "https://github.com/shaharia-lab/slackcli"
-  version "0.21.0"
+  version "0.21.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.0/slackcli-macos"
-      sha256 "57f06ade87966c72fb0ab67b25e714f6e14d7451de8c79e12ca27bc58b83cee5"
+      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.1/slackcli-macos"
+      sha256 "92dce4620e6a6327b722e70295d7b4cd88d3c4997dbbc729a13008163015d280"
 
       def install
         bin.install "slackcli-macos" => "slackcli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.0/slackcli-macos-arm64"
-      sha256 "040fd77e7dc2a087512f4af3365e34a5a62fe4cbe9336e13ff1f99ef339f7c8a"
+      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.1/slackcli-macos-arm64"
+      sha256 "829a64a9aabcc2ad032d088fe4d20df00e383af03ba0ebf59c86312d9cc77f23"
 
       def install
         bin.install "slackcli-macos-arm64" => "slackcli"
@@ -28,16 +28,16 @@ class Slackcli < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.0/slackcli-linux"
-      sha256 "08ca9321b73f3640a52eb95836fb5746f76d9d687603a76a11e483c80e091d5f"
+      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.1/slackcli-linux"
+      sha256 "1fce767ed70021732c7384cba85995850a076d7b09b8597b9cee553107e82b25"
 
       def install
         bin.install "slackcli-linux" => "slackcli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.0/slackcli-linux-arm64"
-      sha256 "66746fcefb201c20f3cc286a8c5bb7f1848ed728a5c0581e81bad51c4355cade"
+      url "https://github.com/shaharia-lab/slackcli/releases/download/v0.21.1/slackcli-linux-arm64"
+      sha256 "b0561a36b1e1a76e0f2b709bc21ca86f9ad82ebb5f033986fa85816fb9973f03"
 
       def install
         bin.install "slackcli-linux-arm64" => "slackcli"
