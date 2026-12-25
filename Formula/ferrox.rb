@@ -4,20 +4,20 @@
 class Ferrox < Formula
   desc "High-performance, stateless LLM API gateway"
   homepage "https://github.com/shaharia-lab/ferrox"
-  version "0.11.1"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.11.1/ferrox-x86_64-apple-darwin.tar.gz"
-      sha256 "3b131990d161796c0e6bb6c88b5fc03c88871292a4407bc7ea7f5234a90ac34f"
+      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.12.0/ferrox-x86_64-apple-darwin.tar.gz"
+      sha256 "e868cae29cbc5ce3d21dbaf66787688f5d8f35b62f5facc79fea6ab0e24e9549"
       def install
         bin.install "ferrox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.11.1/ferrox-aarch64-apple-darwin.tar.gz"
-      sha256 "47eee8f14ecb1c6bdf3940937d7a16a54fa08e1cdc9aa978796d3317f287b23e"
+      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.12.0/ferrox-aarch64-apple-darwin.tar.gz"
+      sha256 "9ac17fd025f99a447ab3951fc013979387eb475a256cc2e4342e1ae4b768cd54"
       def install
         bin.install "ferrox"
       end
@@ -26,15 +26,15 @@ class Ferrox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.11.1/ferrox-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "15cee7f93ed265e6d46b56e74730f47b729777e49d22d2c4df15bd7dac345018"
+      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.12.0/ferrox-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "96aede52e158c580622ebe269e6f4d4fbb5a969440077a197cf334153b87581b"
       def install
         bin.install "ferrox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.11.1/ferrox-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "23dec39a7f805025cbf4d382f357e7af0f0de223acb905a88717bc9237040f2c"
+      url "https://github.com/shaharia-lab/ferrox/releases/download/v0.12.0/ferrox-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "adf25cba5b82d0a48c6a7e9a4930c22099d9f44f28c5cd08b7a3e7efb7b64d4b"
       def install
         bin.install "ferrox"
       end
